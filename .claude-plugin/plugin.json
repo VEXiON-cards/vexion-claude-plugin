@@ -1,0 +1,29 @@
+{
+  "name": "vexion-cards",
+  "displayName": "VEXiON cards",
+  "version": "1.0.0",
+  "description": "Run your VEXiON loyalty program from Claude: weekly reports, win back quiet customers with a previewed push notification, answer card balance questions, and check your card and location setup. Uses the VEXiON cards connector.",
+  "author": {
+    "name": "VEXiON cards (MAMA media s.r.o.)",
+    "email": "support@vexioncards.one",
+    "url": "https://www.vexioncards.one"
+  },
+  "homepage": "https://www.vexioncards.one",
+  "repository": "https://github.com/VEXiON-cards/vexion-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "loyalty",
+    "wallet",
+    "apple-wallet",
+    "google-wallet",
+    "restaurants",
+    "retail",
+    "customers",
+    "push-notifications"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://vexioncards.mintlify.app/ai/mcp-server",
+  "supportUrl": "https://www.vexioncards.one/contact",
+  "privacyPolicyUrl": "https://www.vexioncards.one/gdpr",
+  "termsOfServiceUrl": "https://www.vexioncards.one/terms"
+}

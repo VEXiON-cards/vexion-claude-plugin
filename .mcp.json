@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vexion-cards": {
+      "type": "http",
+      "url": "https://api.vexioncards.one/mcp"
+    }
+  }
+}
